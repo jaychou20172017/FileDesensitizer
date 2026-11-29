@@ -80,7 +80,7 @@ npm run package:win
 当前分发包未配置 Apple Developer ID 公证或 Windows Authenticode 正式签名。面向外部用户正式发布前应完成相应平台的代码签名流程。
 
 
-## 许可 / License
+许可 / License
 
 Copyright (c) 2026 Zhou Jie。非商业用途免费使用，其他使用须事先取得 Zhou Jie 的书面授权；企业内部商业业务使用也须授权。联系：[3504264104@qq.com](mailto:3504264104@qq.com)。
 

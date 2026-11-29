@@ -34,7 +34,7 @@ Packages are generated in root `dist/`; dependencies and build outputs are not c
 Mappings can recover original data: store them separately and restrict access. This is reversible pseudonymization, not a guarantee of anonymization. Current packages lack production Apple Developer ID notarization/Windows Authenticode signing; complete platform signing before normal external distribution. Existing third-party notices remain applicable.
 
 Documentation is bilingual; this update does not translate the application UI, filenames, tests or historical development logs. It does not claim newly executed platform acceptance.
-## 许可 / License
+许可 / License
 
 Copyright (c) 2026 Zhou Jie。非商业用途免费使用，其他使用须事先取得 Zhou Jie 的书面授权；企业内部商业业务使用也须授权。联系：[3504264104@qq.com](mailto:3504264104@qq.com)。
 
